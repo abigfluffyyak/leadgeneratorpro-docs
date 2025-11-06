@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>LeadGeneratorPro — Documentation</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+        }
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f5f6f9;
+            color: #1d1f23;
+        }
+        header {
+            background: linear-gradient(120deg, #2d64dc, #5a9cff);
+            color: #fff;
+            padding: 36px 10%;
+        }
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 32px;
+            letter-spacing: 0.02em;
+        }
+        header p {
+            margin: 0;
+            font-size: 18px;
+        }
+        main {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 40px 24px 64px;
+            background: #fff;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+        }
+        h2 {
+            font-size: 26px;
+            margin-top: 48px;
+            border-bottom: 2px solid #e4e8f0;
+            padding-bottom: 8px;
+        }
+        h3 {
+            font-size: 21px;
+            margin-top: 28px;
+        }
+        h4 {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        ul, ol {
+            padding-left: 22px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .panel {
+            background: #f0f4ff;
+            border-left: 4px solid #2962ff;
+            padding: 16px 20px;
+            margin: 24px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 18px 0;
+        }
+        th, td {
+            border: 1px solid #d8dbe2;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background: #eef2fb;
+            font-weight: 600;
+        }
+        code {
+            background: #eef2fb;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, "Courier New", monospace;
+        }
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #7a7f8d;
+            padding: 24px 0 36px;
+        }
+        .toc {
+            background: #fbfcff;
+            border: 1px solid #e4e8f0;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .toc ol {
+            margin: 0;
+        }
+        @media print {
+            body {
+                background: #fff;
+            }
+            main {
+                box-shadow: none;
+            }
+            header {
+                color: #000;
+                background: #fff;
+                border-bottom: 2px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>LeadGeneratorPro &mdash; Windows Edition</h1>
+    <p>Complete user and integration documentation</p>
+</header>
+<main>
+    <section>
+        <h2 id="overview">1. Overview</h2>
+        <p><strong>LeadGeneratorPro</strong> automates lead research by gathering business details from Google Maps and optional contact/social data from the company website. The Windows desktop app ships with sensible defaults, a built-in XLSX preview, and customizable export formats so teams of any skill level can operate it.</p>
+        <div class="panel">
+            <strong>Key capabilities</strong>
+            <ul>
+                <li>Headless Google Maps scraping powered by Selenium and Chrome.</li>
+                <li>Flexible export options: CSV, JSON, and Excel workbook (XLSX).</li>
+                <li>Per-column field selection for lean datasets.</li>
+                <li>Live progress tracking, cancellation, and detailed logs.</li>
+                <li>Built-in light/dark themes and DPI-aware layout.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="quickstart">2. Quick Start (3 minutes)</h2>
+        <ol>
+            <li><strong>Install prerequisites:</strong> Windows 10/11, .NET 8 Desktop Runtime, Google Chrome, internet access.</li>
+            <li><strong>Extract the release ZIP</strong> to a permanent folder and run <code>LeadGeneratorPro.exe</code>.</li>
+            <li><strong>Enter your search:</strong> Keyword (e.g., <em>bakery</em>), Location (e.g., <em>Amsterdam</em>), set Max Results and Delay if desired.</li>
+            <li><strong>Choose output file:</strong> Click <em>Browse</em>, select a folder, name the CSV (e.g., <em>results.csv</em>).</li>
+            <li><strong>Click Start.</strong> Monitor progress in the Log and Progress bar.</li>
+            <li><strong>Download exports:</strong> Use the green/blue buttons to open CSV/JSON/XLSX once enabled.</li>
+        </ol>
+        <p>If you need to stop early, press <strong>Stop</strong>. The current record completes and the browser closes safely.</p>
+    </section>
+
+    <section>
+        <h2 id="requirements">3. System Requirements</h2>
+        <ul>
+            <li>Windows 10 or 11 (64-bit).</li>
+            <li>.NET 8 Desktop Runtime (<a href="https://dotnet.microsoft.com/en-us/download">download</a> if missing).</li>
+            <li>Google Chrome (latest stable recommended).</li>
+            <li>Internet connection with access to google.com and target business sites.</li>
+            <li>Optional: Microsoft Excel (or compatible viewer) to open XLSX exports.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="installation">4. Installation &amp; Updates</h2>
+        <ol>
+            <li>Download the release ZIP bundle and verify it contains <code>LeadGeneratorPro.exe</code>, libraries, and the <code>selenium-manager</code> folder.</li>
+            <li>Extract everything to a permanent location (example: <code>C:\Apps\GoogleMapsScraper</code>).</li>
+            <li>Run <code>LeadGeneratorPro.exe</code>. Allow Windows SmartScreen (select <em>More info → Run anyway</em> if prompted).</li>
+            <li>Create a desktop shortcut if desired.</li>
+        </ol>
+        <p><strong>Updating:</strong> Download the new release ZIP, replace the old folder contents, and keep your existing output files separately. Preferences (theme, last output path) are stored locally and reused.</p>
+    </section>
+
+    <section>
+        <h2 id="user-interface">5. User Interface Guide</h2>
+        <h3>5.1 Header &amp; Theme</h3>
+        <p>The title bar shows the active edition. Click <strong>Settings</strong> to open the side panel. Use <strong>Dark</strong> or <strong>Light</strong> radio buttons inside Settings for instant theme switching.</p>
+
+        <h3>5.2 Input Grid</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Control</th>
+                    <th>Description</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Keyword</strong></td>
+                    <td>Business type, product, or service to locate.</td>
+                    <td>Examples: <em>coffee roasters</em>, <em>vegan restaurants</em>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Location</strong></td>
+                    <td>Where to search (city, state, country).</td>
+                    <td>Supports combinations like <em>Berlin Germany</em>.</td>
+                </tr>
+                <tr>
+                    <td><strong>Max Results</strong></td>
+                    <td>Upper limit for listings to capture.</td>
+                    <td>Range 1–5000. Lower the value for targeted searches.</td>
+                </tr>
+                <tr>
+                    <td><strong>Delay (ms)</strong></td>
+                    <td>Pause between requests.</td>
+                    <td>Increase (e.g., 1000–1500) if Google shows rate-limit warnings.</td>
+                </tr>
+                <tr>
+                    <td><strong>Output</strong></td>
+                    <td>Path for the primary CSV file.</td>
+                    <td>Use <em>Browse</em> to select folders. Existing filenames spawn numbered copies to protect historical runs.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>5.3 Control Strip</h3>
+        <ul>
+            <li><strong>Start:</strong> Launches a scrape using the current options.</li>
+            <li><strong>Stop:</strong> Requests cancellation. The active record finishes, then Chrome shuts down cleanly.</li>
+            <li><strong>Progress bar:</strong> Visual indicator of processed locations.</li>
+            <li><strong>Settings:</strong> Slides in the configuration panel (see Section 6).</li>
+        </ul>
+
+        <h3>5.4 Download Row</h3>
+        <p>Three full-width buttons open the most recent export for each format. They stay disabled until the underlying file exists.</p>
+
+        <h3>5.5 Log &amp; Excel Preview</h3>
+        <ul>
+            <li><strong>Log:</strong> Scrollable, timestamped status feed. Copy lines for support or record keeping.</li>
+            <li><strong>Excel Preview:</strong> When XLSX export is enabled the latest workbook appears here. It refreshes automatically after each run.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="settings">6. Settings Panel</h2>
+        <h3>6.1 Theme</h3>
+        <p>Toggle between <strong>Dark</strong> and <strong>Light</strong> modes to fit your workspace.</p>
+
+        <h3>6.2 Export Fields</h3>
+        <p>Enable or disable any of the following columns. All are checked by default:</p>
+        <ul>
+            <li><strong>Business basics:</strong> Name, Category, Address, Phone, Website, Rating, ReviewsCount, PlusCode, MapsUrl, OpeningHours.</li>
+            <li><strong>Web + social:</strong> Email, Facebook, Instagram, Twitter, LinkedIn, YouTube, Yelp, TripAdvisor, ContactPage.</li>
+        </ul>
+        <p>Unchecked fields are removed from every export format—useful when only limited data is needed.</p>
+
+        <h3>6.3 Export Formats</h3>
+        <ul>
+            <li><strong>CSV:</strong> Spreadsheet-friendly comma-separated file.</li>
+            <li><strong>JSON:</strong> Structured data ideal for scripts and APIs.</li>
+            <li><strong>XLSX:</strong> Excel workbook with headers and formatting (drives the preview panel).</li>
+        </ul>
+        <p>Change these selections anytime. The next run reflects the updated combination.</p>
+    </section>
+
+    <section>
+        <h2 id="workflow">7. Standard Workflow</h2>
+        <ol>
+            <li>Open the app and adjust theme or field selections if needed.</li>
+            <li>Fill in search parameters and choose the output CSV via <em>Browse</em>.</li>
+            <li>Press <strong>Start</strong>. During execution the log will show consent handling, discovered listings, and saved files.</li>
+            <li>Allow the run to finish; wait for the log to display <em>Done.</em></li>
+            <li>Open the desired export via the Download buttons or navigate to the output folder manually.</li>
+            <li>Close or reconfigure and run another search.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2 id="integration">8. Integrating with Existing Systems</h2>
+        <p>Use the exports to feed CRM, marketing automation, or analytics pipelines. Below are examples for each format.</p>
+
+        <h3>8.1 CSV ingestion</h3>
+        <ul>
+            <li><strong>Excel:</strong> Open directly; columns auto-size to fit content.</li>
+            <li><strong>CRM import:</strong> Most CRMs support CSV import. Map columns (e.g., <em>Name → Company Name</em>, <em>Email → Primary Email</em>).</li>
+            <li><strong>Python / Pandas:</strong> <code>df = pandas.read_csv("results_1.csv")</code></li>
+        </ul>
+
+        <h3>8.2 JSON handling</h3>
+        <pre><code>// Example Node.js consumption
+const leads = require("./results_1.json");
+leads.forEach(lead =&gt; {
+    // Insert into database or call an API
+});</code></pre>
+
+        <h3>8.3 XLSX automation</h3>
+        <p>Use <code>ClosedXML</code> or <code>EPPlus</code> in .NET to merge spreadsheets or push data into dashboards:</p>
+        <pre><code>using ClosedXML.Excel;
+var wb = new XLWorkbook("results_1.xlsx");
+var ws = wb.Worksheet(1); // first sheet
+// Iterate rows, push to your system</code></pre>
+
+        <div class="panel">
+            <strong>Field consistency</strong>
+            <p>The column order and property names match across CSV, JSON, and XLSX exports. Disable a column in Settings if it is not needed by your integration to save post-processing time.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 id="troubleshooting">9. Troubleshooting &amp; FAQs</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Issue</th>
+                    <th>Cause</th>
+                    <th>Resolution</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>“Enter keyword and location.”</td>
+                    <td>Required inputs empty.</td>
+                    <td>Populate both fields before starting.</td>
+                </tr>
+                <tr>
+                    <td>App closes immediately.</td>
+                    <td>.NET 8 Desktop Runtime missing.</td>
+                    <td>Install the runtime and relaunch.</td>
+                </tr>
+                <tr>
+                    <td>Chrome driver error.</td>
+                    <td>Chrome not installed, outdated, or blocked.</td>
+                    <td>Install/upgrade Chrome and allow the executable in antivirus.</td>
+                </tr>
+                <tr>
+                    <td>Download buttons disabled.</td>
+                    <td>No export produced yet or format unchecked.</td>
+                    <td>Wait for completion and ensure the format is enabled in Settings.</td>
+                </tr>
+                <tr>
+                    <td>Excel preview empty.</td>
+                    <td>XLSX export disabled or zero rows scraped.</td>
+                    <td>Enable XLSX in Settings and confirm valid search terms.</td>
+                </tr>
+                <tr>
+                    <td>Controls look clipped on another monitor.</td>
+                    <td>DPI scaling change.</td>
+                    <td>Restart the app on that monitor; layout adapts automatically.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2 id="best-practices">10. Best Practices</h2>
+        <ul>
+            <li>Respect Google Maps terms of service; use reasonable delays and avoid excessive concurrent runs.</li>
+            <li>Break very broad markets into city or district batches for higher accuracy.</li>
+            <li>Verify scraped contact details manually before outreach.</li>
+            <li>Keep Chrome updated so Selenium Manager can download a matching driver.</li>
+            <li>Back up your output directory or sync to cloud storage after each campaign.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="appendix">11. Appendix: File Structure</h2>
+        <ul>
+            <li><code>LeadGeneratorPro.exe</code> &mdash; Windows desktop application.</li>
+            <li><code>WebDriver*.dll</code>, <code>selenium-manager\*</code> &mdash; Selenium dependencies.</li>
+            <li><code>ClosedXML.dll</code>, <code>DocumentFormat.OpenXml.dll</code> &mdash; Excel export libraries.</li>
+            <li><code>USER_GUIDE.md</code> &mdash; Markdown version of the guide (optional reference).</li>
+            <li><code>documentation.html</code> (this file) &mdash; Distributable documentation for end users.</li>
+        </ul>
+    </section>
+</main>
+<footer>
+    &copy; 2025 LeadGeneratorPro. All rights reserved.
+</footer>
+</body>
+</html>
